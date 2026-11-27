@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/pest-control-and-cleaning-prices-uae-3/sitemap.xml
